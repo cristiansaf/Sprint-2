@@ -96,7 +96,7 @@ jovi-lensai/
 ### Opção 1 — Abrir direto no navegador (mais simples)
 ```bash
 # Clone o repositório
-git clone https://github.com/seu-usuario/jovi-lensai.git
+git clone https://github.com/cristiansaf/Sprint-2.git
 
 # Entre na pasta
 cd jovi-lensai
@@ -212,7 +212,10 @@ script.js
 
 | Nome | RM | Turma |
 |------|----|-------|
-| Estudante 1 | RM00000 | 1TDSPA |
+| Cristian Schmidt | RM570183 | 1ESPU |
+| Henrique Lira | RM571009 | 1ESPU |
+| Lucas latuf | RMRM570068 | 1ESPU |
+| Lucas Cardoso | RM571430 | 1ESPU |
 
 ---
 
