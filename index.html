@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="JOVI LensAI — A câmera inteligente com IA contextual para estudantes." />
+  <title>JOVI LensAI — A câmera que pensa por você</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Syne (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVBAR
+  ============================================================ -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Navegação principal">
+    <div class="nav-container">
+
+      <!-- Logo -->
+      <a href="#hero" class="nav-logo" aria-label="JOVI LensAI — Início">
+        <span class="logo-icon" aria-hidden="true">◈</span>
+        <span class="logo-text">JOVI <em>LensAI</em></span>
+      </a>
+
+      <!-- Links desktop -->
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#problema" class="nav-link">Problema</a></li>
+        <li><a href="#persona"  class="nav-link">Persona</a></li>
+        <li><a href="#features" class="nav-link">Funcionalidades</a></li>
+        <li><a href="#ia-acao"  class="nav-link">IA em Ação</a></li>
+        <li><a href="#galeria"  class="nav-link">Galeria</a></li>
+        <li><a href="#contato"  class="nav-link">Contato</a></li>
+      </ul>
+
+      <!-- Controles direita -->
+      <div class="nav-actions">
+        <!-- Botão dark/light -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema claro/escuro" title="Alternar tema">
+          <span class="theme-icon" id="themeIcon">☀</span>
+        </button>
+
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Overlay mobile -->
+    <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+  </nav>
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section class="hero" id="hero" aria-label="Seção principal">
+
+    <!-- Partículas decorativas (criadas via JS) -->
+    <div class="hero-particles" id="heroParticles" aria-hidden="true"></div>
+
+    <!-- Grade decorativa -->
+    <div class="hero-grid" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot" aria-hidden="true"></span>
+        IA Contextual para Estudantes
+      </div>
+
+      <h1 class="hero-title">
+        A câmera que<br/>
+        <span class="gradient-text">pensa por você.</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        JOVI LensAI detecta automaticamente o contexto da sala de aula,
+        ajusta foco, exposição e ângulo — capturando cada detalhe da lousa
+        com clareza perfeita, mesmo em condições difíceis de iluminação.
+      </p>
+
+      <div class="hero-cta">
+        <button class="btn btn-primary" id="heroCta" aria-label="Experimentar JOVI LensAI agora">
+          <span>Experimentar Agora</span>
+          <span class="btn-arrow" aria-hidden="true">→</span>
+        </button>
+        <a href="#features" class="btn btn-ghost">Ver Funcionalidades</a>
+      </div>
+
+      <!-- Métricas rápidas -->
+      <div class="hero-stats" role="list" aria-label="Estatísticas rápidas">
+        <div class="hero-stat" role="listitem">
+          <strong>98%</strong><span>Precisão de foco</span>
+        </div>
+        <div class="hero-stat" role="listitem">
+          <strong>&lt;0,3s</strong><span>Tempo de resposta</span>
+        </div>
+        <div class="hero-stat" role="listitem">
+          <strong>5×</strong><span>Mais nitidez</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mockup câmera -->
+    <div class="hero-visual" aria-hidden="true">
+      <div class="camera-mockup">
+        <div class="camera-body">
+          <div class="camera-lens">
+            <div class="lens-ring lens-ring-1"></div>
+            <div class="lens-ring lens-ring-2"></div>
+            <div class="lens-ring lens-ring-3"></div>
+            <div class="lens-core">
+              <span class="lens-ai-label">AI</span>
+            </div>
+          </div>
+          <div class="camera-screen">
+            <div class="screen-scanline"></div>
+            <div class="screen-hud">
+              <span class="hud-tag">AUTO FOCUS ✓</span>
+              <span class="hud-tag">CONTEXT: LOUSA</span>
+              <span class="hud-tag">HDR ON</span>
+            </div>
+          </div>
+        </div>
+        <div class="camera-glow" aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <!-- Scroll hint -->
+    <div class="scroll-hint" aria-hidden="true">
+      <span class="scroll-line"></span>
+      <span>scroll</span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SEÇÃO PROBLEMA
+  ============================================================ -->
+  <section class="section problema" id="problema" aria-labelledby="problema-titulo">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-tag">O Problema</span>
+        <h2 id="problema-titulo" class="section-title">
+          Estudantes perdem conteúdo<br/>
+          <span class="gradient-text">todos os dias.</span>
+        </h2>
+        <p class="section-desc">
+          Pesquisas com mais de 2.400 universitários brasileiros revelam
+          um padrão preocupante de perda de conteúdo em sala de aula.
+        </p>
+      </div>
+
+      <!-- Cards de estatísticas -->
+      <div class="stats-grid" role="list" aria-label="Estatísticas do problema">
+
+        <article class="stat-card" role="listitem" data-aos="fade-up">
+          <div class="stat-number gradient-text">73%</div>
+          <div class="stat-label">dos estudantes já perderam conteúdo importante por foto borrada ou ilegível</div>
+          <div class="stat-bar"><div class="stat-fill" data-pct="73"></div></div>
+        </article>
+
+        <article class="stat-card featured" role="listitem" data-aos="fade-up" data-delay="100">
+          <div class="stat-number gradient-text">4×</div>
+          <div class="stat-label">mais tentativas de foto são necessárias antes de obter uma imagem utilizável</div>
+          <div class="stat-icon" aria-hidden="true">📸</div>
+        </article>
+
+        <article class="stat-card" role="listitem" data-aos="fade-up" data-delay="200">
+          <div class="stat-number gradient-text">12s</div>
+          <div class="stat-label">perdidos por foto em média — tempo que poderia ser usado para absorver conteúdo</div>
+          <div class="stat-bar"><div class="stat-fill" data-pct="85"></div></div>
+        </article>
+
+      </div>
+
+      <!-- Citação -->
+      <blockquote class="problema-quote">
+        <p>"Eu perco mais tempo tentando tirar uma foto legível do que copiando no caderno."</p>
+        <cite>— Estudante de Engenharia, USP</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SEÇÃO PERSONA
+  ============================================================ -->
+  <section class="section persona" id="persona" aria-labelledby="persona-titulo">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-tag">Nossa Persona</span>
+        <h2 id="persona-titulo" class="section-title">
+          Conheça <span class="gradient-text">Ana</span>
+        </h2>
+      </div>
+
+      <div class="persona-layout">
+
+        <!-- Card persona -->
+        <div class="persona-card">
+          <div class="persona-avatar" aria-hidden="true">
+            <div class="avatar-circle">
+              <span class="avatar-initials">ANA</span>
+            </div>
+            <div class="avatar-glow"></div>
+          </div>
+          <div class="persona-info">
+            <h3 class="persona-name">Ana Silva</h3>
+            <p class="persona-role">Estudante de Administração · 2º ano · FIAP</p>
+            <ul class="persona-tags" aria-label="Características">
+              <li>22 anos</li>
+              <li>São Paulo, SP</li>
+              <li>Trabalha meio período</li>
+              <li>iPhone 12</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Dores + Ganhos -->
+        <div class="persona-details">
+          <div class="persona-block pain">
+            <h4 class="block-title">
+              <span class="block-icon" aria-hidden="true">✕</span>
+              Dores
+            </h4>
+            <ul class="block-list" aria-label="Dores da persona">
+              <li>Fotos borradas quando o professor apaga a lousa rápido</li>
+              <li>Imagens ilegíveis em salas com iluminação fluorescente</li>
+              <li>Perda de conteúdo nos últimos minutos de aula</li>
+              <li>Vergonha de pedir para o professor repetir</li>
+              <li>Reprovas por material de estudo incompleto</li>
+            </ul>
+          </div>
+
+          <div class="persona-block gain">
+            <h4 class="block-title">
+              <span class="block-icon" aria-hidden="true">✓</span>
+              O que ela quer
+            </h4>
+            <ul class="block-list" aria-label="Desejos da persona">
+              <li>Capturar conteúdo sem precisar repetir foto</li>
+              <li>Focar na aula, não na câmera</li>
+              <li>Material organizado automaticamente</li>
+              <li>Solução discreta e rápida</li>
+              <li>Segurança de que não vai perder conteúdo</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SEÇÃO FUNCIONALIDADES
+  ============================================================ -->
+  <section class="section features" id="features" aria-labelledby="features-titulo">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-tag">Funcionalidades</span>
+        <h2 id="features-titulo" class="section-title">
+          Tecnologia que <span class="gradient-text">antecipa</span><br/>suas necessidades
+        </h2>
+      </div>
+
+      <div class="features-grid" role="list" aria-label="Funcionalidades do produto">
+
+        <article class="feature-card" role="listitem">
+          <div class="feature-icon" aria-hidden="true">◎</div>
+          <h3 class="feature-title">Foco Preditivo</h3>
+          <p class="feature-desc">A IA identifica texto e diagramas na lousa e ajusta o foco antes mesmo do clique.</p>
+        </article>
+
+        <article class="feature-card" role="listitem">
+          <div class="feature-icon" aria-hidden="true">◈</div>
+          <h3 class="feature-title">HDR Contextual</h3>
+          <p class="feature-desc">Algoritmo de exposição adaptado para luz fluorescente de sala de aula, eliminando glare.</p>
+        </article>
+
+        <article class="feature-card" role="listitem">
+          <div class="feature-icon" aria-hidden="true">⬡</div>
+          <h3 class="feature-title">Captura Automática</h3>
+          <p class="feature-desc">Detecta quando a lousa está completa e captura automaticamente sem interação do usuário.</p>
+        </article>
+
+        <article class="feature-card" role="listitem">
+          <div class="feature-icon" aria-hidden="true">◇</div>
+          <h3 class="feature-title">OCR em Tempo Real</h3>
+          <p class="feature-desc">Converte texto capturado em documento editável instantaneamente, já organizado por aula.</p>
+        </article>
+
+        <article class="feature-card" role="listitem">
+          <div class="feature-icon" aria-hidden="true">△</div>
+          <h3 class="feature-title">Correção Geométrica</h3>
+          <p class="feature-desc">Corrige perspectiva e distorção automaticamente para que a foto pareça frontal.</p>
+        </article>
+
+        <article class="feature-card" role="listitem">
+          <div class="feature-icon" aria-hidden="true">○</div>
+          <h3 class="feature-title">Modo Furtivo</h3>
+          <p class="feature-desc">Sem flash, sem som — captura discreta que não interrompe a dinâmica da sala.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SEÇÃO IA EM AÇÃO (interativa com JS)
+  ============================================================ -->
+  <section class="section ia-acao" id="ia-acao" aria-labelledby="ia-titulo">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-tag">IA em Ação</span>
+        <h2 id="ia-titulo" class="section-title">
+          Veja a IA <span class="gradient-text">transformar</span><br/>cada foto
+        </h2>
+        <p class="section-desc">Clique nos botões abaixo para simular o processamento da JOVI LensAI em diferentes cenários.</p>
+      </div>
+
+      <!-- Controles de cenário -->
+      <div class="ia-controls" role="group" aria-label="Cenários de IA">
+        <button class="ia-btn active" data-scenario="lousa" aria-pressed="true">Lousa</button>
+        <button class="ia-btn" data-scenario="anotacoes" aria-pressed="false">Anotações</button>
+        <button class="ia-btn" data-scenario="slide" aria-pressed="false">Slide</button>
+        <button class="ia-btn" data-scenario="livro" aria-pressed="false">Livro</button>
+      </div>
+
+      <!-- Display do cenário -->
+      <div class="ia-display" role="region" aria-live="polite" aria-label="Resultado do cenário selecionado">
+
+        <div class="ia-before-after">
+
+          <div class="ia-panel before-panel">
+            <div class="panel-label">Sem IA</div>
+            <div class="ia-image-placeholder before" id="iaBefore" aria-label="Foto sem processamento de IA">
+              <div class="img-noise"></div>
+              <span class="img-caption" id="beforeCaption">Foto borrada da lousa</span>
+            </div>
+          </div>
+
+          <div class="ia-divider" aria-hidden="true">
+            <span class="divider-icon">⟷</span>
+            <span class="divider-badge">VS</span>
+          </div>
+
+          <div class="ia-panel after-panel">
+            <div class="panel-label neon">Com JOVI LensAI</div>
+            <div class="ia-image-placeholder after" id="iaAfter" aria-label="Foto processada pela IA">
+              <div class="img-clear"></div>
+              <span class="img-caption" id="afterCaption">Lousa nítida e corrigida</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Detalhes do cenário -->
+        <div class="ia-scenario-info" id="iaScenarioInfo">
+          <h3 id="iaScenarioTitle" class="scenario-title">Modo Lousa</h3>
+          <p id="iaScenarioDesc" class="scenario-desc">
+            A IA identifica a lousa, corrige perspectiva, elimina reflexos e aumenta o contraste do texto automaticamente.
+          </p>
+          <ul id="iaScenarioFeatures" class="scenario-features" aria-label="Recursos aplicados">
+            <li>✓ Correção de perspectiva</li>
+            <li>✓ Eliminação de glare</li>
+            <li>✓ Super contraste de texto</li>
+            <li>✓ Auto-corte de bordas</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       GALERIA / SLIDESHOW
+  ============================================================ -->
+  <section class="section galeria" id="galeria" aria-labelledby="galeria-titulo">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-tag">Galeria</span>
+        <h2 id="galeria-titulo" class="section-title">
+          JOVI em <span class="gradient-text">contexto real</span>
+        </h2>
+      </div>
+
+      <div class="slideshow-wrapper" role="region" aria-label="Galeria de imagens JOVI LensAI" aria-roledescription="carrossel">
+
+        <!-- Slides -->
+        <div class="slideshow-track" id="slideshowTrack" aria-live="off">
+          <!-- Slides injetados via JS -->
+        </div>
+
+        <!-- Controles -->
+        <button class="slide-btn prev" id="slidePrev" aria-label="Slide anterior">‹</button>
+        <button class="slide-btn next" id="slideNext" aria-label="Próximo slide">›</button>
+
+        <!-- Indicadores -->
+        <div class="slide-dots" id="slideDots" role="tablist" aria-label="Selecionar slide"></div>
+
+        <!-- Progresso automático -->
+        <div class="slide-progress" aria-hidden="true">
+          <div class="progress-bar" id="slideProgress"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FORMULÁRIO DE CONTATO / CADASTRO
+  ============================================================ -->
+  <section class="section contato" id="contato" aria-labelledby="contato-titulo">
+    <div class="container">
+
+      <div class="form-wrapper">
+
+        <div class="form-side-info">
+          <span class="section-tag">Acesso Antecipado</span>
+          <h2 id="contato-titulo" class="section-title">
+            Seja a primeira a<br/><span class="gradient-text">usar a JOVI.</span>
+          </h2>
+          <p class="section-desc">
+            Cadastre-se para o beta exclusivo e receba acesso antecipado à câmera que vai
+            transformar sua vida acadêmica.
+          </p>
+          <ul class="form-perks" aria-label="Benefícios do cadastro">
+            <li>✓ Acesso beta gratuito por 3 meses</li>
+            <li>✓ Suporte prioritário</li>
+            <li>✓ Desconto de 40% no lançamento</li>
+          </ul>
+        </div>
+
+        <!-- Formulário -->
+        <form class="signup-form" id="signupForm" novalidate aria-label="Formulário de cadastro para acesso antecipado">
+
+          <div class="form-group">
+            <label for="inputNome" class="form-label">Nome completo</label>
+            <input
+              type="text"
+              id="inputNome"
+              name="nome"
+              class="form-input"
+              placeholder="Ex: Ana Silva"
+              autocomplete="name"
+              aria-required="true"
+              aria-describedby="erroNome"
+            />
+            <span class="form-error" id="erroNome" role="alert" aria-live="assertive"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="inputEmail" class="form-label">E-mail</label>
+            <input
+              type="email"
+              id="inputEmail"
+              name="email"
+              class="form-input"
+              placeholder="ana@email.com"
+              autocomplete="email"
+              aria-required="true"
+              aria-describedby="erroEmail"
+            />
+            <span class="form-error" id="erroEmail" role="alert" aria-live="assertive"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="inputSenha" class="form-label">Senha</label>
+            <div class="input-with-toggle">
+              <input
+                type="password"
+                id="inputSenha"
+                name="senha"
+                class="form-input"
+                placeholder="Mínimo 6 caracteres"
+                autocomplete="new-password"
+                aria-required="true"
+                aria-describedby="erroSenha senhaHint"
+              />
+              <button type="button" class="toggle-senha" id="toggleSenha" aria-label="Mostrar ou esconder senha">👁</button>
+            </div>
+            <span class="form-hint" id="senhaHint">Mínimo 6 caracteres</span>
+            <span class="form-error" id="erroSenha" role="alert" aria-live="assertive"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            <span id="submitBtnText">Garantir Meu Acesso Beta</span>
+            <span class="btn-arrow" aria-hidden="true">→</span>
+          </button>
+
+          <!-- Feedback de sucesso/erro -->
+          <div class="form-feedback" id="formFeedback" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo footer-logo" aria-label="JOVI LensAI — Voltar ao topo">
+          <span class="logo-icon" aria-hidden="true">◈</span>
+          <span class="logo-text">JOVI <em>LensAI</em></span>
+        </a>
+        <p class="footer-tagline">A câmera que pensa por você.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Navegação do rodapé">
+        <a href="#problema">Problema</a>
+        <a href="#persona">Persona</a>
+        <a href="#features">Funcionalidades</a>
+        <a href="#ia-acao">IA em Ação</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <p class="footer-copy">
+        © 2025 JOVI LensAI · Projeto acadêmico FIAP Sprint 2 · Web Development
+      </p>
+    </div>
+  </footer>
+
+  <!-- Toast de notificação -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
